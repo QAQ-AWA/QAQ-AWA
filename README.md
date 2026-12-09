@@ -15,9 +15,5 @@
 - 🔌 [飞牛 OS / 群晖 VMM 单网口 OpenWrt 旁路由配置教程：14 步防断网实操](https://halfair.top/posts/6460)
 - ✈️ [伊朗德黑兰自由行纯干货攻略：换汇、办卡、Snapp 打车与避坑教程](https://halfair.top/posts/81938)
 
-#### 🛠️ 开源项目
-- **CS-Helper 三端战术辅助矩阵**：[cs-helper](https://github.com/QAQ-AWA/cs-helper)（云端中枢）· [cs-helper-exe](https://github.com/QAQ-AWA/cs-helper-exe)（Tauri + Rust 桌面探针）· [cs-helper-android](https://github.com/QAQ-AWA/cs-helper-android)（Flutter 副屏）— [开发实录](https://halfair.top/posts/81920)
-- **独立博客源码**：[QAQ-AWA.github.io](https://github.com/QAQ-AWA/QAQ-AWA.github.io)（Astro 5 + Cloudflare / Vercel 边缘架构）
-
 #### 📫 联系与订阅
 - Blog: [https://halfair.top](https://halfair.top) · RSS: [https://halfair.top/rss.xml](https://halfair.top/rss.xml) · Email: `7780102@qq.com`
