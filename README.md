@@ -3,7 +3,7 @@
 > 不要温和地走进那个良夜。 / *Do not go gentle into that good night.*
 
 个人独立博客：**[HalfAirの博客 (halfair.top)](https://halfair.top)** · **[RSS 订阅](https://halfair.top/rss.xml)**  
-记录技术折腾、边缘网络架构、开源工具开发、软路由硬件、远方纪实与生活随笔。
+记录技术折腾、数码外设与日常随笔。
 
 ---
 
